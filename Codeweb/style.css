@@ -1,0 +1,237 @@
+/* --- RESET & CHUNG --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: #F1E9D2;
+    font-family: 'Calibri', sans-serif;
+    color: #8E6F4E;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* SỬA LỖI: Để chạy được trên điện thoại */
+.container { 
+    max-width: 1100px; 
+    width: 95%; 
+    margin: 0 auto; 
+    position: relative; 
+}
+
+.top-bar {
+    background-color: #A67B5B;
+    color: #F1E9D2;
+    padding: 10px 0;
+    font-weight: bold;
+    z-index: 10;
+    position: relative;
+}
+
+.top-bar .container { display: flex; justify-content: space-between; }
+
+.main-header {
+    position: relative;
+    padding: 100px 0;
+    text-align: center;
+    background-image: url('https://sieupet.com/sites/default/files/pictures/images/1-1-1-1024x678.jpg'); 
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 600px;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.header-content {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-header h1 {
+    font-family: 'Playpen Sans', cursive;
+    color: #F1E9D2;
+    font-size: 42px; 
+    font-weight: bold;
+    text-transform: uppercase; 
+    padding: 20px 40px;
+    border: 5px solid #F1E9D2;
+    display: inline-block; 
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.summary-section {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.summary-text {
+    font-size: 20px;
+    color: #F1E9D2;
+    margin-bottom: 35px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.summary-featured-image img {
+    width: 100%; /* Sửa để không bị tràn màn hình */
+    max-width: 700px;
+    border-radius: 10px;
+    border: 4px solid #F1E9D2;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* --- MENU --- */
+.navbar {
+    background-color: #6B4F3A;
+    padding: 15px 0;
+    position: relative;
+    z-index: 20;
+}
+
+.navbar ul { display: flex; justify-content: center; list-style: none; flex-wrap: wrap; }
+
+.navbar ul li a {
+    color: #F1E9D2;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 5px 15px;
+    font-weight: bold;
+    display: block;
+}
+
+.hero-grid { display: flex; margin-top: 30px; gap: 30px; flex-wrap: wrap; }
+
+.side-menu {
+    width: 280px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.side-menu h3 { background-color: #A67B5B; color: #fff; padding: 15px; }
+
+.side-menu ul li a {
+    display: block; padding: 15px; text-decoration: none; color: #6B4F3A;
+    border-bottom: 1px solid #F1E9D2;
+}
+
+.content-box { flex: 1; background-color: #fff; border-radius: 10px; min-height: 100px; }
+
+/* --- SẢN PHẨM NỔI BẬT --- */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 0 20px 0;
+}
+
+.section-title {
+    font-size: 28px;
+    color: #6B4F3A;
+    font-weight: bold;
+}
+
+.nav-arrows span {
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-left: 8px;
+    color: #666;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+.pets-horizontal-list {
+    display: flex; 
+    gap: 20px; 
+    overflow-x: auto; 
+    padding: 20px 0;
+}
+
+.pet-card {
+    flex: 0 0 260px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.pet-card:hover { transform: translateY(-8px); }
+
+.pet-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.pet-info { padding: 20px; text-align: left; }
+
+.pet-info h3 { font-size: 18px; color: #4A3728; margin-bottom: 10px; }
+
+.pet-price { color: #D4A373; font-weight: bold; font-size: 16px; }
+
+/* --- FOOTER --- */
+.main-footer {
+    background-color: #4A3728;
+    color: #F1E9D2;
+    padding: 40px 0;
+    margin-top: 50px;
+    border-top: 5px solid #D4A373;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-social a {
+    color: #F1E9D2;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* --- BẢNG GIÁ --- */
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.price-table th, .price-table td {
+    padding: 15px;
+    vertical-align: top; 
+    border: 1px solid #eee; 
+    text-align: left;
+}
+
+.price-table thead { background-color: #A67B5B; color: white; }
+
+.price-table tr:nth-child(even) { background-color: #FAFAFA; }
+
+/* --- MOBILE RESPONSIVE --- */
+@media (max-width: 768px) {
+    .main-header h1 { font-size: 28px; padding: 10px 20px; }
+    .hero-grid { flex-direction: column; }
+    .side-menu { width: 100%; }
+    .footer-content { flex-direction: column; text-align: center; }
+}
